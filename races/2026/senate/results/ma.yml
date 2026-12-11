@@ -1,0 +1,22 @@
+# Votes exclude blank ballots; other_votes holds write-ins and every other line the source counts.
+result:
+  race: RACE-USA-MA-SENATOR-2026_GENERAL
+  decided_by: plurality
+  total_votes: 2698238
+  candidates:
+    - candidacy: CANDIDACY-USA-MA-SENATOR-2026_GENERAL-MARKEY_ED_3N
+      votes: 1718276
+      winner: true
+    - candidacy: CANDIDACY-USA-MA-SENATOR-2026_GENERAL-DEATON_JH_5A
+      votes: 855969
+    - candidacy: CANDIDACY-USA-MA-SENATOR-2026_GENERAL-AYYADURAI_SH_2Z
+      votes: 61085
+    - candidacy: CANDIDACY-USA-MA-SENATOR-2026_GENERAL-TACHE_JO_8U
+      votes: 59097
+  other_votes:
+    - label: All others
+      votes: 3811
+  source:
+    title: Massachusetts Secretary of the Commonwealth, Election Statistics (PD43+), 2026 U.S. Senate General Election
+    url: https://electionstats.state.ma.us/elections/view/173531/
+    accessed_on: "2026-12-11"
