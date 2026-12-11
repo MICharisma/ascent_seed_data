@@ -1,0 +1,18 @@
+# Votes exclude blank ballots; other_votes holds write-ins and every other line the source counts.
+result:
+  race: RACE-USA-MA-DISTRICT_ATTORNEY-NORFOLK-2026_GENERAL
+  decided_by: plurality
+  total_votes: 268903
+  candidates:
+    - candidacy: CANDIDACY-USA-MA-DISTRICT_ATTORNEY-NORFOLK-2026_GENERAL-PERKINS_DJ_3Q
+      votes: 191293
+      winner: true
+    - candidacy: CANDIDACY-USA-MA-DISTRICT_ATTORNEY-NORFOLK-2026_GENERAL-PAGLIARULO_JS_7S
+      votes: 76524
+  other_votes:
+    - label: All others
+      votes: 1086
+  source:
+    title: Massachusetts Secretary of the Commonwealth, Election Statistics (PD43+), 2026 District Attorney General Election, Norfolk District
+    url: https://electionstats.state.ma.us/elections/view/173608/
+    accessed_on: "2026-12-11"
