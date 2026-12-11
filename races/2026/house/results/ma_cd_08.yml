@@ -1,0 +1,20 @@
+# Votes exclude blank ballots; other_votes holds write-ins and every other line the source counts.
+result:
+  race: RACE-USA-MA-CONGRESS-CD_8-2026_GENERAL
+  decided_by: plurality
+  total_votes: 293454
+  candidates:
+    - candidacy: CANDIDACY-USA-MA-CONGRESS-CD_8-2026_GENERAL-LYNCH_ST_3K
+      votes: 204532
+      winner: true
+    - candidacy: CANDIDACY-USA-MA-CONGRESS-CD_8-2026_GENERAL-BURKE_RB_3H
+      votes: 77158
+    - candidacy: CANDIDACY-USA-MA-CONGRESS-CD_8-2026_GENERAL-WALTERS_RS_6G
+      votes: 11030
+  other_votes:
+    - label: All others
+      votes: 734
+  source:
+    title: Massachusetts Secretary of the Commonwealth, Election Statistics (PD43+), 2026 U.S. House General Election, District 8
+    url: https://electionstats.state.ma.us/elections/view/173528/
+    accessed_on: "2026-12-11"

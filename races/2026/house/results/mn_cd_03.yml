@@ -1,0 +1,18 @@
+# Votes exclude blank ballots; other_votes holds write-ins.
+result:
+  race: RACE-USA-MN-CONGRESS-CD_3-2026_GENERAL
+  decided_by: plurality
+  total_votes: 378010
+  candidates:
+    - candidacy: CANDIDACY-USA-MN-CONGRESS-CD_3-2026_GENERAL-MORRISON_KL_6F
+      votes: 242087
+      winner: true
+    - candidacy: CANDIDACY-USA-MN-CONGRESS-CD_3-2026_GENERAL-BASS_TY_8J
+      votes: 135511
+  other_votes:
+    - label: Write-in
+      votes: 412
+  source:
+    title: Minnesota Secretary of State, 2026 General Election Results, U.S. Representative District 3
+    url: https://electionresults.sos.mn.gov/Results/Index?ersElectionId=201&scenario=USRepresentative
+    accessed_on: "2026-12-11"
