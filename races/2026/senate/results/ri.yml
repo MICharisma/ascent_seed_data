@@ -1,0 +1,20 @@
+# Votes exclude blank ballots; other_votes holds write-ins.
+result:
+  race: RACE-USA-RI-SENATOR-2026_GENERAL
+  decided_by: plurality
+  total_votes: 360424
+  candidates:
+    - candidacy: CANDIDACY-USA-RI-SENATOR-2026_GENERAL-REED_JC_4M
+      votes: 240707
+      winner: true
+    - candidacy: CANDIDACY-USA-RI-SENATOR-2026_GENERAL-MCKAY_RY_2T
+      votes: 105459
+    - candidacy: CANDIDACY-USA-RI-SENATOR-2026_GENERAL-BAHRY_MC_6D
+      votes: 13563
+  other_votes:
+    - label: Write-in
+      votes: 695
+  source:
+    title: Rhode Island Board of Elections, November 3, 2026 General Election Results
+    url: https://electionresults.ri.gov/results/public/rhodeisland/elections/2026StatewideGeneralElection
+    accessed_on: "2026-12-11"
