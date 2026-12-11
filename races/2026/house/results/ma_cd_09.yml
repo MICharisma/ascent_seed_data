@@ -1,0 +1,18 @@
+# Votes exclude blank ballots; other_votes holds write-ins and every other line the source counts.
+result:
+  race: RACE-USA-MA-CONGRESS-CD_9-2026_GENERAL
+  decided_by: plurality
+  total_votes: 358186
+  candidates:
+    - candidacy: CANDIDACY-USA-MA-CONGRESS-CD_9-2026_GENERAL-KEATING_BL_8X
+      votes: 218204
+      winner: true
+    - candidacy: CANDIDACY-USA-MA-CONGRESS-CD_9-2026_GENERAL-MACALLISTER_R_2F
+      votes: 139667
+  other_votes:
+    - label: All others
+      votes: 315
+  source:
+    title: Massachusetts Secretary of the Commonwealth, Election Statistics (PD43+), 2026 U.S. House General Election, District 9
+    url: https://electionstats.state.ma.us/elections/view/173546/
+    accessed_on: "2026-12-11"

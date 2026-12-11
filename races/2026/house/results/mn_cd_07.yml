@@ -1,0 +1,18 @@
+# Votes exclude blank ballots; other_votes holds write-ins.
+result:
+  race: RACE-USA-MN-CONGRESS-CD_7-2026_GENERAL
+  decided_by: plurality
+  total_votes: 330882
+  candidates:
+    - candidacy: CANDIDACY-USA-MN-CONGRESS-CD_7-2026_GENERAL-FISCHBACH_MC_4V
+      votes: 214691
+      winner: true
+    - candidacy: CANDIDACY-USA-MN-CONGRESS-CD_7-2026_GENERAL-OSBERG_ER_2P
+      votes: 115869
+  other_votes:
+    - label: Write-in
+      votes: 322
+  source:
+    title: Minnesota Secretary of State, 2026 General Election Results, U.S. Representative District 7
+    url: https://electionresults.sos.mn.gov/Results/Index?ersElectionId=201&scenario=USRepresentative
+    accessed_on: "2026-12-11"

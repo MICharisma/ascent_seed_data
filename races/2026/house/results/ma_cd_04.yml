@@ -1,0 +1,18 @@
+# Votes exclude blank ballots; other_votes holds write-ins and every other line the source counts.
+result:
+  race: RACE-USA-MA-CONGRESS-CD_4-2026_GENERAL
+  decided_by: plurality
+  total_votes: 303216
+  candidates:
+    - candidacy: CANDIDACY-USA-MA-CONGRESS-CD_4-2026_GENERAL-AUCHINCLOSS_JK_5A
+      votes: 201643
+      winner: true
+    - candidacy: CANDIDACY-USA-MA-CONGRESS-CD_4-2026_GENERAL-STALCUP_TH_5A
+      votes: 100330
+  other_votes:
+    - label: All others
+      votes: 1243
+  source:
+    title: Massachusetts Secretary of the Commonwealth, Election Statistics (PD43+), 2026 U.S. House General Election, District 4
+    url: https://electionstats.state.ma.us/elections/view/173600/
+    accessed_on: "2026-12-11"
