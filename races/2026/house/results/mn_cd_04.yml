@@ -1,0 +1,18 @@
+# Votes exclude blank ballots; other_votes holds write-ins.
+result:
+  race: RACE-USA-MN-CONGRESS-CD_4-2026_GENERAL
+  decided_by: plurality
+  total_votes: 336244
+  candidates:
+    - candidacy: CANDIDACY-USA-MN-CONGRESS-CD_4-2026_GENERAL-MCCOLLUM_BT_4B
+      votes: 245700
+      winner: true
+    - candidacy: CANDIDACY-USA-MN-CONGRESS-CD_4-2026_GENERAL-WIKSTROM_PL_7Y
+      votes: 90067
+  other_votes:
+    - label: Write-in
+      votes: 477
+  source:
+    title: Minnesota Secretary of State, 2026 General Election Results, U.S. Representative District 4
+    url: https://electionresults.sos.mn.gov/Results/Index?ersElectionId=201&scenario=USRepresentative
+    accessed_on: "2026-12-11"

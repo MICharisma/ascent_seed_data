@@ -1,0 +1,20 @@
+# Votes exclude blank ballots; other_votes holds write-ins and every other line the source counts.
+result:
+  race: RACE-USA-MA-CONGRESS-CD_3-2026_GENERAL
+  decided_by: plurality
+  total_votes: 267909
+  candidates:
+    - candidacy: CANDIDACY-USA-MA-CONGRESS-CD_3-2026_GENERAL-TRAHAN_LR_7D
+      votes: 180235
+      winner: true
+    - candidacy: CANDIDACY-USA-MA-CONGRESS-CD_3-2026_GENERAL-GROSSI_GR_4S
+      votes: 80639
+    - candidacy: CANDIDACY-USA-MA-CONGRESS-CD_3-2026_GENERAL-CONLON_DN_3U
+      votes: 6727
+  other_votes:
+    - label: All others
+      votes: 308
+  source:
+    title: Massachusetts Secretary of the Commonwealth, Election Statistics (PD43+), 2026 U.S. House General Election, District 3
+    url: https://electionstats.state.ma.us/elections/view/173537/
+    accessed_on: "2026-12-11"

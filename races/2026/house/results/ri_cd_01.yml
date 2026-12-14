@@ -1,0 +1,20 @@
+# Votes exclude blank ballots; other_votes holds write-ins.
+result:
+  race: RACE-USA-RI-CONGRESS-CD_1-2026_GENERAL
+  decided_by: plurality
+  total_votes: 163455
+  candidates:
+    - candidacy: CANDIDACY-USA-RI-CONGRESS-CD_1-2026_GENERAL-AMO_GB_7L
+      votes: 112112
+      winner: true
+    - candidacy: CANDIDACY-USA-RI-CONGRESS-CD_1-2026_GENERAL-KEENAN_KL_6T
+      votes: 44902
+    - candidacy: CANDIDACY-USA-RI-CONGRESS-CD_1-2026_GENERAL-DESOUZA_PD_2U
+      votes: 6212
+  other_votes:
+    - label: Write-in
+      votes: 229
+  source:
+    title: Rhode Island Board of Elections, November 3, 2026 General Election Results, Representative in Congress District 1
+    url: https://electionresults.ri.gov/results/public/rhodeisland/elections/2026StatewideGeneralElection
+    accessed_on: "2026-12-11"

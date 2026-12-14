@@ -1,0 +1,20 @@
+# Votes exclude blank ballots; other_votes holds write-ins.
+result:
+  race: RACE-USA-MN-CONGRESS-CD_5-2026_GENERAL
+  decided_by: plurality
+  total_votes: 344522
+  candidates:
+    - candidacy: CANDIDACY-USA-MN-CONGRESS-CD_5-2026_GENERAL-OMAR_IL_8H
+      votes: 263500
+      winner: true
+    - candidacy: CANDIDACY-USA-MN-CONGRESS-CD_5-2026_GENERAL-NAGEL_JH_3P
+      votes: 55851
+    - candidacy: CANDIDACY-USA-MN-CONGRESS-CD_5-2026_GENERAL-JACKSON_DV_4A
+      votes: 24236
+  other_votes:
+    - label: Write-in
+      votes: 935
+  source:
+    title: Minnesota Secretary of State, 2026 General Election Results, U.S. Representative District 5
+    url: https://electionresults.sos.mn.gov/Results/Index?ersElectionId=201&scenario=USRepresentative
+    accessed_on: "2026-12-11"

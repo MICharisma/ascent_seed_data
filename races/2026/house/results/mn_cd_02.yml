@@ -1,0 +1,18 @@
+# Votes exclude blank ballots; other_votes holds write-ins.
+result:
+  race: RACE-USA-MN-CONGRESS-CD_2-2026_GENERAL
+  decided_by: plurality
+  total_votes: 375243
+  candidates:
+    - candidacy: CANDIDACY-USA-MN-CONGRESS-CD_2-2026_GENERAL-LITTLE_MT_2E
+      votes: 214282
+      winner: true
+    - candidacy: CANDIDACY-USA-MN-CONGRESS-CD_2-2026_GENERAL-PRATT_ER_7L
+      votes: 160646
+  other_votes:
+    - label: Write-in
+      votes: 315
+  source:
+    title: Minnesota Secretary of State, 2026 General Election Results, U.S. Representative District 2
+    url: https://electionresults.sos.mn.gov/Results/Index?ersElectionId=201&scenario=USRepresentative
+    accessed_on: "2026-12-11"

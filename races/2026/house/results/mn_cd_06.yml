@@ -1,0 +1,18 @@
+# Votes exclude blank ballots; other_votes holds write-ins.
+result:
+  race: RACE-USA-MN-CONGRESS-CD_6-2026_GENERAL
+  decided_by: plurality
+  total_votes: 367358
+  candidates:
+    - candidacy: CANDIDACY-USA-MN-CONGRESS-CD_6-2026_GENERAL-EMMER_TM_8V
+      votes: 204709
+      winner: true
+    - candidacy: CANDIDACY-USA-MN-CONGRESS-CD_6-2026_GENERAL-CHAPIN_DG_7Z
+      votes: 162220
+  other_votes:
+    - label: Write-in
+      votes: 429
+  source:
+    title: Minnesota Secretary of State, 2026 General Election Results, U.S. Representative District 6
+    url: https://electionresults.sos.mn.gov/Results/Index?ersElectionId=201&scenario=USRepresentative
+    accessed_on: "2026-12-11"

@@ -1,0 +1,18 @@
+# Votes exclude blank ballots; other_votes holds write-ins and every other line the source counts.
+result:
+  race: RACE-USA-MA-CONGRESS-CD_1-2026_GENERAL
+  decided_by: plurality
+  total_votes: 277621
+  candidates:
+    - candidacy: CANDIDACY-USA-MA-CONGRESS-CD_1-2026_GENERAL-NEAL_RC_5Z
+      votes: 180528
+      winner: true
+    - candidacy: CANDIDACY-USA-MA-CONGRESS-CD_1-2026_GENERAL-MILLERON_ND_8A
+      votes: 94868
+  other_votes:
+    - label: All others
+      votes: 2225
+  source:
+    title: Massachusetts Secretary of the Commonwealth, Election Statistics (PD43+), 2026 U.S. House General Election, District 1
+    url: https://electionstats.state.ma.us/elections/view/173553/
+    accessed_on: "2026-12-11"
